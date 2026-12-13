@@ -1,0 +1,42 @@
+{
+  "name": "openapi-context",
+  "version": "0.1.0",
+  "description": "Convert Swagger/OpenAPI and Postman collections into token-optimized Markdown context for AI agents",
+  "type": "module",
+  "bin": {
+    "openapi-context": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "tsup src/cli.ts --watch",
+    "build": "tsup src/cli.ts --format esm --dts --clean",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "openapi",
+    "swagger",
+    "postman",
+    "ai",
+    "llm",
+    "markdown",
+    "cli",
+    "context"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@clack/prompts": "^0.10.0",
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.0.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.7.0"
+  }
+}
