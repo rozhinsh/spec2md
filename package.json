@@ -1,10 +1,10 @@
 {
-  "name": "spec2md",
+  "name": "spec-to-md",
   "version": "0.1.0",
   "description": "Convert Swagger/OpenAPI and Postman specs into token-optimized Markdown context for AI agents (Claude Code, Cursor, Codex)",
   "type": "module",
   "bin": {
-    "spec2md": "./dist/cli.js"
+    "spec2md": "dist/cli.js"
   },
   "files": [
     "dist",
