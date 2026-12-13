@@ -1,29 +1,41 @@
 {
-  "name": "openapi-context",
+  "name": "spec2md",
   "version": "0.1.0",
-  "description": "Convert Swagger/OpenAPI and Postman collections into token-optimized Markdown context for AI agents",
+  "description": "Convert Swagger/OpenAPI and Postman specs into token-optimized Markdown context for AI agents (Claude Code, Cursor, Codex)",
   "type": "module",
   "bin": {
-    "openapi-context": "./dist/cli.js"
+    "spec2md": "./dist/cli.js"
   },
   "files": [
     "dist",
     "README.md"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rozhinsh/spec2md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rozhinsh/spec2md/issues"
+  },
+  "homepage": "https://github.com/rozhinsh/spec2md#readme",
   "scripts": {
     "dev": "tsup src/cli.ts --watch",
     "build": "tsup src/cli.ts --format esm --dts --clean",
     "prepublishOnly": "npm run build"
   },
   "keywords": [
+    "spec2md",
     "openapi",
     "swagger",
     "postman",
+    "markdown",
     "ai",
     "llm",
-    "markdown",
+    "context",
+    "claude-code",
+    "cursor",
     "cli",
-    "context"
+    "frontend"
   ],
   "engines": {
     "node": ">=18.0.0"
